@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Operatori", "Operatori\Operatori.csproj", "{52FE6952-E523-40B3-A9AE-CBAFB4C0312B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52FE6952-E523-40B3-A9AE-CBAFB4C0312B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52FE6952-E523-40B3-A9AE-CBAFB4C0312B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52FE6952-E523-40B3-A9AE-CBAFB4C0312B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52FE6952-E523-40B3-A9AE-CBAFB4C0312B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA3CC6BB-A775-420B-90B2-5C864AD00B68}
+	EndGlobalSection
+EndGlobal
